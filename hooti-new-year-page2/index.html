@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>For You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background" aria-hidden="true"></div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <!-- PAGE 1: password -->
+  <main class="page is-active" id="page1">
+    <div class="content">
+      <div class="seal" aria-hidden="true">♥</div>
+      <h1 id="title"></h1>
+      <p class="subtitle" id="subtitle"></p>
+      <form id="form" autocomplete="off" novalidate>
+        <label class="sr-only" for="password">Password</label>
+        <input type="password" id="password">
+        <button type="submit" id="button"></button>
+      </form>
+      <p class="error" id="error" role="alert"></p>
+    </div>
+  </main>
+
+  <!-- PAGE 2: love message and photo gift -->
+  <section class="page" id="page2" tabindex="-1">
+    <div class="content wide">
+      <h2 id="loveTitle"></h2>
+      <p class="message" id="message"></p>
+      <button type="button" id="gift"></button>
+      <div class="gallery" id="gallery" hidden></div>
+    </div>
+  </section>
+
+  <dialog id="viewer">
+    <img id="viewerImage" alt="">
+    <form method="dialog"><button>Close</button></form>
+  </dialog>
+
+  <!-- MUSIC: put your song at audio/song.mp3 -->
+  <audio id="song" src="audio/song.mp3" loop preload="auto"></audio>
+  <button type="button" id="music" hidden>▶ Play music</button>
+
+  <script src="js/config.js"></script>
+  <script src="js/love.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/password.js"></script>
+</body>
+</html>
